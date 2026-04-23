@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}  Home Page {% endblock %}
+
+{% block content %} 
+        <div class="detail">
+            <h2>{{ tovar.nomi }}</h2>
+            <h3>{{ tovar.content }}</h3>
+            <h4>Narxi: {{ tovar.narxi }} so'm</h4>
+            {% if tovar.rasm %}
+                <img src="{{ tovar.rasm.url }}" alt="{{ tovar.nomi }}" width="200">
+            {% endif %}
+            <small>{{ tovar.created_at }}</small><br><br>
+            <a href="{% url 'tovar_update' tovar.id %}"><button type="submit">Yangilash</button></a>
+            <a href="{% url 'tovar_delete' tovar.id %}"><button type="submit">O'chirish</button></a>
+        </div>
+{% endblock %}

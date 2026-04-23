@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(216, 208, 197)
+}
+
+.navbar{
+    background-color: rgb(124, 137, 166);
+    padding: 10px;
+    margin: 10px;
+}
+.bosh{
+    text-align: center;
+    font-size: 60px;
+}
+.matn{
+    text-align: center;
+    font-size: 40px;
+}
+.post{
+    text-align: center;
+    border: 1px, solid black; 
+    padding: 10px; 
+    margin-bottom: 10px;
+    margin: 0 400px 10px;
+    background-color: rgb(208, 224, 231);
+}
+.detail{
+    text-align: center;
+    border: 1px, solid black; 
+    padding: 10px; 
+    margin-bottom: 10px;
+    margin: 0 400px 10px;
+    background-color: rgb(179, 219, 218);
+}
+.p{
+    text-align: center;
+}

@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %} Postlar {% endblock %}
+
+{% block content %}
+<style>
+    .new {
+        display: block;
+        text-align: center;
+        margin: 20px auto;
+        font-size: 20px;
+    }
+    .new button {
+        background-color: white;
+        color: black;
+        border: none;
+        padding: 10px 4%;
+        border-radius: 5px;
+    }
+</style>
+<a href="{% url 'tovar_create' %}" class="new"><button type="submit">Yangi post yaratish</button></a><br><br>
+
+
+{% for tovar in tovars %}
+        <div class="post">
+            <h2>{{ tovar.nomi }}</h2>
+            <h3>{{ tovar.content }}</h3>
+            <h4>Narxi: {{ tovar.narxi }} so'm</h4>
+            {% if tovar.rasm %}
+                <img src="{{ tovar.rasm.url }}" alt="{{ tovar.nomi }}" width="200">
+            {% endif %}
+            <small>{{ tovar.created_at }}</small><br><br>
+            <a href="{% url 'tovar_detail' tovar_id=tovar.id %}">Batafsil</a>
+        </div>
+    {% endfor %}
+{% endblock %}  
